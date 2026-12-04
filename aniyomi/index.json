@@ -21,13 +21,11 @@
   {
     "name": "Aniyomi: Meus Animes Blog",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog",
-    "apk": "aniyomi-ptbr.meusanimesblog-v14.1.apk",
+    "apk": "aniyomi-ptbr.meusanimesblog-v14.5.apk",
     "lang": "pt-BR",
-    "code": 1,
-    "version": "14.1",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 0,
-    "sha256": "249cbd37fc2dbba9e427c01893ae79e25b22b012041dad18c873ece691044e66",
-    "size": 94373,
     "sources": [
       {
         "name": "Meus Animes Blog",
@@ -35,7 +33,9 @@
         "id": "7563458232042555222",
         "baseUrl": "https://meusanimes.blog"
       }
-    ]
+    ],
+    "sha256": "df10e273dd35fc2b2bb338f3b68e6a5450ec9add657c6bfee8903d8a13fb483c",
+    "size": 104277
   },
   {
     "name": "Aniyomi: Telegram",

@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Tachiyomi: Revistas & Quadrinhos",
+    "pkg": "eu.kanade.tachiyomi.extension.ptbr.revistasquadrinhos",
+    "apk": "mihon-ptbr.revistasquadrinhos-v1.4.5.apk",
+    "lang": "pt-BR",
+    "code": 5,
+    "version": "1.4.5",
+    "nsfw": 1,
+    "sha256": "d7fd23ff942fa626688260c07ee6d948a75975ef5a3f52e720d8d751e152f2ba",
+    "size": 137329,
+    "sources": [
+      {
+        "name": "Revistas & Quadrinhos",
+        "lang": "pt-BR",
+        "id": "1763357642354111128",
+        "baseUrl": "https://revistasequadrinhos.com"
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: Telegram",
+    "pkg": "eu.kanade.tachiyomi.extension.all.telegram",
+    "apk": "mihon-all.telegram-v1.4.11.apk",
+    "lang": "all",
+    "code": 11,
+    "version": "1.4.11",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Telegram",
+        "lang": "all",
+        "id": "4405013446256217008",
+        "baseUrl": "https://t.me"
+      }
+    ],
+    "sha256": "c271a0c4396df9d8cd40f76884a201f5ad57de7b07272928335290474cae77b1",
+    "size": 26285147
+  },
+  {
+    "name": "Tachiyomi: Telegram +18",
+    "pkg": "eu.kanade.tachiyomi.extension.all.telegramadult",
+    "apk": "mihon-all.telegramadult-v1.4.11.apk",
+    "lang": "all",
+    "code": 11,
+    "version": "1.4.11",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Telegram +18",
+        "lang": "all",
+        "id": "8817929113459754165",
+        "baseUrl": "https://t.me"
+      }
+    ],
+    "sha256": "c9a64fc3977560e25a6a92fb96e4220cbdb9de8b6a8c7993b696ed048c519909",
+    "size": 26285167
+  }
+]

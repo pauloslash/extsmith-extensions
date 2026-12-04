@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "name": "ExtSmith plugins",
+  "plugins": [
+    {
+      "pluginId": "extsmith.ptbr.meusanimesblog",
+      "name": "Meus Animes Blog",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "meusanimesblog-1.ppp",
+      "sha256": "57e29023fd247083368e84fe143a0be5a6f830e2c4e83b1aed20945987895ef0",
+      "signature": "f5NXgo/ZyJ7mMd5NBNfJsVCdD5PcA/m0q3fPgq1RQqbQzlPcLb8YfBgtuMqKlLZXBRH2SpeskbXqQe2mpNsNCw==",
+      "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
+      "description": "Meus Animes Blog (https://meusanimes.blog) · ExtSmith",
+      "nsfw": false
+    },
+    {
+      "pluginId": "io.github.pauloslash.meusanimes",
+      "name": "Meus Animes Blog",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "meusanimes-2.ppp",
+      "sha256": "50a1adf0242b8b51eca6f27a25db4514762cbba747e174acce7026f622d10715",
+      "signature": "qaCK43Ki8NoCccJLjkB8qplgC7E64SHQjezlPaUJA2LfW2H7bUuUT434sikBaswDSKHqtxdJoyGniGQuw+9JBA==",
+      "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
+      "description": "Animes dublados e legendados do Meus Animes Blog (meusanimes.blog).",
+      "nsfw": false
+    }
+  ]
+}

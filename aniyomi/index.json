@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Aniyomi: Meus Animes Blog",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.meusanimesblog",
+    "apk": "aniyomi-en.meusanimesblog-v14.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sha256": "98a55783f690b4ba84e296d3a456193901e0be68b169e7b0dd1cf7c6ee213d2a",
+    "size": 94345,
+    "sources": [
+      {
+        "name": "Meus Animes Blog",
+        "lang": "en",
+        "id": "790826454017236666",
+        "baseUrl": "https://meusanimes.blog"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Meus Animes Blog",
+    "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog",
+    "apk": "aniyomi-ptbr.meusanimesblog-v14.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sha256": "249cbd37fc2dbba9e427c01893ae79e25b22b012041dad18c873ece691044e66",
+    "size": 94373,
+    "sources": [
+      {
+        "name": "Meus Animes Blog",
+        "lang": "pt-BR",
+        "id": "7563458232042555222",
+        "baseUrl": "https://meusanimes.blog"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Telegram",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.telegram",
+    "apk": "aniyomi-all.telegram-v14.10.apk",
+    "lang": "all",
+    "code": 10,
+    "version": "14.10",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Telegram",
+        "lang": "all",
+        "id": "241333668108547250",
+        "baseUrl": "https://t.me"
+      }
+    ],
+    "sha256": "ddd41153efcab01553939e068673d16234e11fa970f5bf14e0f1bf079f0c3108",
+    "size": 25366978
+  },
+  {
+    "name": "Aniyomi: Telegram +18",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.telegramadult",
+    "apk": "aniyomi-all.telegramadult-v14.10.apk",
+    "lang": "all",
+    "code": 10,
+    "version": "14.10",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Telegram +18",
+        "lang": "all",
+        "id": "2738890657530522937",
+        "baseUrl": "https://t.me"
+      }
+    ],
+    "sha256": "e2d055c37ceb1cbc597c0cf426e824141d8fcd987f30543a32c00f6ccc712c61",
+    "size": 25366986
+  }
+]

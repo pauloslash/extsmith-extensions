@@ -19,15 +19,29 @@
     {
       "pluginId": "io.github.pauloslash.meusanimes",
       "name": "Meus Animes Blog",
-      "versionCode": 2,
-      "versionName": "1.2",
+      "versionCode": 5,
+      "versionName": "1.5",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "meusanimes-2.ppp",
-      "sha256": "50a1adf0242b8b51eca6f27a25db4514762cbba747e174acce7026f622d10715",
-      "signature": "qaCK43Ki8NoCccJLjkB8qplgC7E64SHQjezlPaUJA2LfW2H7bUuUT434sikBaswDSKHqtxdJoyGniGQuw+9JBA==",
+      "package": "meusanimes-5.ppp",
+      "sha256": "6658b752be9347799adbb1b30df523ca533dfc0c84d26d414cc45f0df585420e",
+      "signature": "7Lk2O6+zG/TRaIJG+4VMdCC/rzDqNlpHZQUSfxp2U2ymMh5Pjb/BUFjdhwgBZqsjOD2gkJ5oW4QHvl2TxjsnAw==",
       "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
       "description": "Animes dublados e legendados do Meus Animes Blog (meusanimes.blog).",
+      "nsfw": false
+    },
+    {
+      "pluginId": "extsmith.en.eporner",
+      "name": "Eporner",
+      "versionCode": 6,
+      "versionName": "1.6",
+      "apiVersion": "1.0",
+      "author": "ExtSmith",
+      "package": "eporner-6.ppp",
+      "sha256": "9efa78d58389f0829e377173d75eba2066385295752f8a7c5eb0fdc7d2840b56",
+      "signature": "UFBCDvVBZex0qeVLzaE6RQ8qcDgSqWpLld6Mcf2KCNCZnSoYSJ75UzBclBbYwlXMWuupm1JhT4DRTsRcfU9NDA==",
+      "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
+      "description": "Eporner (https://www.eporner.com) · ExtSmith",
       "nsfw": false
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "tadami:com.sf.tadami.extension.en.redecanaisfilmes": {
+    "file": "tadami-en.redecanaisfilmes-v1.5.1.apk",
+    "size": 133158
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.en.redecanaisfilmes": {
+    "file": "aniyomi-en.redecanaisfilmes-v14.1.apk",
+    "size": 85469
+  },
+  "tadami:com.sf.tadami.extension.ptbr.meusanimesblog": {
+    "file": "tadami-ptbr.meusanimesblog-v1.5.17.apk",
+    "size": 170158
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog": {
+    "file": "aniyomi-ptbr.meusanimesblog-v14.17.apk",
+    "size": 117192
+  }
+}

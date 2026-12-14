@@ -18,5 +18,9 @@
   "tadami:com.sf.tadami.extension.ptbr.overflix": {
     "file": "tadami-ptbr.overflix-v1.5.1.apk",
     "size": 180022
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.overflix": {
+    "file": "aniyomi-ptbr.overflix-v14.1.apk",
+    "size": 115158
   }
 }

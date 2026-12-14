@@ -22,5 +22,9 @@
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.overflix": {
     "file": "aniyomi-ptbr.overflix-v14.1.apk",
     "size": 115158
+  },
+  "tadami:com.sf.tadami.extension.ptbr.xvideos": {
+    "file": "tadami-ptbr.xvideos-v1.5.1.apk",
+    "size": 153226
   }
 }

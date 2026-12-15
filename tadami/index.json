@@ -20,20 +20,20 @@
   {
     "name": "Tadami: Overflix",
     "pkg": "com.sf.tadami.extension.ptbr.overflix",
-    "apk": "tadami-ptbr.overflix-v1.5.5.apk",
+    "apk": "tadami-ptbr.overflix-v1.5.6.apk",
     "lang": "en",
-    "code": 5,
-    "version": "1.5.5",
+    "code": 6,
+    "version": "1.5.6",
     "sources": [
       {
         "name": "Overflix",
         "lang": "en",
         "id": "2599678406619740338",
-        "baseUrl": "https://encontrei.me"
+        "baseUrl": "https://www.overflix.garden"
       }
     ],
-    "sha256": "9371a306097bd0d9448df882a8a53325cdc5f86ef6403c0fa52fbc7e676e4d68",
-    "size": 221766
+    "sha256": "cf1d1bcd65566f9977b9b088e79976045fe75529bb313f1b0074497ce98d8702",
+    "size": 221774
   },
   {
     "name": "Tadami: Rede Canais - Filmes",

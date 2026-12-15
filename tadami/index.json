@@ -20,10 +20,10 @@
   {
     "name": "Tadami: Overflix",
     "pkg": "com.sf.tadami.extension.ptbr.overflix",
-    "apk": "tadami-ptbr.overflix-v1.5.4.apk",
+    "apk": "tadami-ptbr.overflix-v1.5.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "1.5.4",
+    "code": 5,
+    "version": "1.5.5",
     "sources": [
       {
         "name": "Overflix",
@@ -32,7 +32,7 @@
         "baseUrl": "https://encontrei.me"
       }
     ],
-    "sha256": "fcea9ebfb7beb708d22d40f9d67fbe86b0dfd0f598f078da837e438c56fb2559",
+    "sha256": "9371a306097bd0d9448df882a8a53325cdc5f86ef6403c0fa52fbc7e676e4d68",
     "size": 221766
   },
   {

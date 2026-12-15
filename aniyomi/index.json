@@ -21,10 +21,10 @@
   {
     "name": "Aniyomi: Overflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.overflix",
-    "apk": "aniyomi-ptbr.overflix-v14.4.apk",
+    "apk": "aniyomi-ptbr.overflix-v14.5.apk",
     "lang": "pt-BR",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 0,
     "sources": [
       {
@@ -34,8 +34,8 @@
         "baseUrl": "https://encontrei.me"
       }
     ],
-    "sha256": "dc9db48881617c3a82dff7dfd352eae91aafef21833cbddde8ddaa586ddb9769",
-    "size": 134193
+    "sha256": "cc836f1d627954c1ed9e627b9daf865dc1ec8a98ea927b3c7e722a52f9a9f1d7",
+    "size": 134203
   },
   {
     "name": "Aniyomi: Rede Canais - Filmes",

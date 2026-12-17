@@ -1,26 +1,26 @@
 {
   "tadami:com.sf.tadami.extension.en.redecanaisfilmes": {
-    "file": "tadami-en.redecanaisfilmes-v1.5.4.apk",
-    "size": 200006
+    "file": "tadami-en.redecanaisfilmes-v1.5.5.apk",
+    "size": 204898
   },
   "aniyomi:eu.kanade.tachiyomi.animeextension.en.redecanaisfilmes": {
-    "file": "aniyomi-en.redecanaisfilmes-v14.4.apk",
-    "size": 114625
+    "file": "aniyomi-en.redecanaisfilmes-v14.5.apk",
+    "size": 116876
   },
   "tadami:com.sf.tadami.extension.ptbr.meusanimesblog": {
-    "file": "tadami-ptbr.meusanimesblog-v1.5.20.apk",
-    "size": 236022
+    "file": "tadami-ptbr.meusanimesblog-v1.5.21.apk",
+    "size": 240922
   },
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog": {
-    "file": "aniyomi-ptbr.meusanimesblog-v14.20.apk",
-    "size": 146264
+    "file": "aniyomi-ptbr.meusanimesblog-v14.21.apk",
+    "size": 148728
   },
   "tadami:com.sf.tadami.extension.ptbr.overflix": {
-    "file": "tadami-ptbr.overflix-v1.5.7.apk",
-    "size": 223046
+    "file": "tadami-ptbr.overflix-v1.5.8.apk",
+    "size": 226666
   },
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.overflix": {
-    "file": "aniyomi-ptbr.overflix-v14.7.apk",
-    "size": 135080
+    "file": "aniyomi-ptbr.overflix-v14.8.apk",
+    "size": 136750
   }
 }

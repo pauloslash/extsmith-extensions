@@ -20,20 +20,20 @@
   {
     "name": "Tadami: Overflix",
     "pkg": "com.sf.tadami.extension.ptbr.overflix",
-    "apk": "tadami-ptbr.overflix-v1.5.9.apk",
+    "apk": "tadami-ptbr.overflix-v1.5.12.apk",
     "lang": "en",
-    "code": 9,
-    "version": "1.5.9",
+    "code": 12,
+    "version": "1.5.12",
     "sources": [
       {
         "name": "Overflix",
         "lang": "en",
         "id": "2599678406619740338",
-        "baseUrl": "https://www.overflix.garden"
+        "baseUrl": "https://encontrei.me"
       }
     ],
-    "sha256": "0c10e938f22f8bb7d911f77e8ae9e37ec49a14e824c3bf1ffc405b273030b6d5",
-    "size": 242638
+    "sha256": "ec0f8ef043f6ac358123af29fe01e8417f608c14d1bb6ce8ba6449b88cab85d5",
+    "size": 250278
   },
   {
     "name": "Tadami: Pluto TV",

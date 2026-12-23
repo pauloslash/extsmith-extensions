@@ -21,21 +21,21 @@
   {
     "name": "Aniyomi: Overflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.overflix",
-    "apk": "aniyomi-ptbr.overflix-v14.9.apk",
+    "apk": "aniyomi-ptbr.overflix-v14.12.apk",
     "lang": "pt-BR",
-    "code": 9,
-    "version": "14.9",
+    "code": 12,
+    "version": "14.12",
     "nsfw": 0,
     "sources": [
       {
         "name": "Overflix",
         "lang": "pt-BR",
         "id": "5004896770252072183",
-        "baseUrl": "https://www.overflix.garden"
+        "baseUrl": "https://encontrei.me"
       }
     ],
-    "sha256": "0bed56b45e40a0940821cc2da1af5e8e4fdc959932cdf62b597ff341b1f18665",
-    "size": 143990
+    "sha256": "024df03744da1f5fb0085c463618775bc6c250bb9969b72db2640ed76f6f0b43",
+    "size": 147145
   },
   {
     "name": "Aniyomi: Pluto TV",

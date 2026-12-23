@@ -38,10 +38,10 @@
   {
     "name": "Tadami: Pluto TV",
     "pkg": "com.sf.tadami.extension.ptbr.plutotv",
-    "apk": "tadami-ptbr.plutotv-v1.5.2.apk",
+    "apk": "tadami-ptbr.plutotv-v1.5.3.apk",
     "lang": "en",
-    "code": 2,
-    "version": "1.5.2",
+    "code": 3,
+    "version": "1.5.3",
     "sources": [
       {
         "name": "Pluto TV",
@@ -50,8 +50,8 @@
         "baseUrl": "https://pluto.tv"
       }
     ],
-    "sha256": "6e08e6c57faf5d4f3cf3cfc6c4e79fd7b001ad49ad8129e7a84607418bd102af",
-    "size": 250578
+    "sha256": "66e69f7f2c261f686572487bf5e2f0141f05b2da1cc65057fbb177c00af9c2b9",
+    "size": 251362
   },
   {
     "name": "Tadami: Rede Canais - Filmes",

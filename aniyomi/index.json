@@ -2,10 +2,10 @@
   {
     "name": "Aniyomi: Meus Animes Blog",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog",
-    "apk": "aniyomi-ptbr.meusanimesblog-v14.22.apk",
+    "apk": "aniyomi-ptbr.meusanimesblog-v14.24.apk",
     "lang": "pt-BR",
-    "code": 22,
-    "version": "14.22",
+    "code": 24,
+    "version": "14.24",
     "nsfw": 0,
     "sources": [
       {
@@ -15,8 +15,8 @@
         "baseUrl": "https://meusanimes.blog"
       }
     ],
-    "sha256": "85b4d15416c5cde2acff940939a7f9290ee744ec4d20241d7b66926ef60b81dd",
-    "size": 155510
+    "sha256": "3bc4ddb8015665eef6e3e888b0872216e3bc618a44235e653c5f2fb451d9e0cd",
+    "size": 158687
   },
   {
     "name": "Aniyomi: Overflix",

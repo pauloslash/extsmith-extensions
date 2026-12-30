@@ -1,24 +1,5 @@
 [
   {
-    "name": "Aniyomi: Meus Animes Blog",
-    "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog",
-    "apk": "aniyomi-ptbr.meusanimesblog-v14.24.apk",
-    "lang": "pt-BR",
-    "code": 24,
-    "version": "14.24",
-    "nsfw": 0,
-    "sources": [
-      {
-        "name": "Meus Animes Blog",
-        "lang": "pt-BR",
-        "id": "7563458232042555222",
-        "baseUrl": "https://meusanimes.blog"
-      }
-    ],
-    "sha256": "3bc4ddb8015665eef6e3e888b0872216e3bc618a44235e653c5f2fb451d9e0cd",
-    "size": 158687
-  },
-  {
     "name": "Aniyomi: Pluto TV",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.plutotv",
     "apk": "aniyomi-ptbr.plutotv-v14.6.apk",

@@ -52,5 +52,23 @@
     ],
     "sha256": "7827c9a084adbc0de7ad84a29d1f9b99767a9fcb7ac92de4734becb81546921b",
     "size": 262606
+  },
+  {
+    "name": "Tadami: Rede Canais - Filmes",
+    "pkg": "com.sf.tadami.extension.en.redecanaisfilmes",
+    "apk": "tadami-en.redecanaisfilmes-v1.5.9.apk",
+    "lang": "en",
+    "code": 9,
+    "version": "1.5.9",
+    "sources": [
+      {
+        "name": "Rede Canais - Filmes",
+        "lang": "en",
+        "id": "2645194861736322475",
+        "baseUrl": "https://www18.redecanais.in"
+      }
+    ],
+    "sha256": "9e88c774bf51ec4b5b6b7e2d169ff10f563ccbbc041e45729937f7eb4161cd1d",
+    "size": 244386
   }
 ]

@@ -22,5 +22,13 @@
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.overflix": {
     "file": "aniyomi-ptbr.overflix-v14.12.apk",
     "size": 153871
+  },
+  "tadami:com.sf.tadami.extension.en.redecanaisfilmes": {
+    "file": "tadami-en.redecanaisfilmes-v1.5.9.apk",
+    "size": 244386
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.en.redecanaisfilmes": {
+    "file": "aniyomi-en.redecanaisfilmes-v14.9.apk",
+    "size": 134394
   }
 }

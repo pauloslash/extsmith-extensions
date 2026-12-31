@@ -55,5 +55,24 @@
     ],
     "sha256": "1fe6e811a523af9a6cde1773a79c8cb5342910d1bf702b1727ce78390336de86",
     "size": 135364
+  },
+  {
+    "name": "Aniyomi: Rede Canais - Filmes",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.redecanaisfilmes",
+    "apk": "aniyomi-en.redecanaisfilmes-v14.9.apk",
+    "lang": "en",
+    "code": 9,
+    "version": "14.9",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Rede Canais - Filmes",
+        "lang": "en",
+        "id": "2644705766592588760",
+        "baseUrl": "https://www18.redecanais.in"
+      }
+    ],
+    "sha256": "97e1c04e39b966095cc59e01f0193f26e63645ccbb3341e5893a91dfdbf3151e",
+    "size": 134394
   }
 ]

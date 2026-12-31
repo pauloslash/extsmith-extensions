@@ -38,10 +38,10 @@
   {
     "name": "Tadami: Pluto TV",
     "pkg": "com.sf.tadami.extension.ptbr.plutotv",
-    "apk": "tadami-ptbr.plutotv-v1.5.6.apk",
+    "apk": "tadami-ptbr.plutotv-v1.5.8.apk",
     "lang": "en",
-    "code": 6,
-    "version": "1.5.6",
+    "code": 8,
+    "version": "1.5.8",
     "sources": [
       {
         "name": "Pluto TV",
@@ -50,7 +50,7 @@
         "baseUrl": "https://pluto.tv"
       }
     ],
-    "sha256": "649d0e3369d65b74b51be10ac9e5ea91a4d896efda8cf4bce8f5c3e0a19d9dc5",
-    "size": 251362
+    "sha256": "7827c9a084adbc0de7ad84a29d1f9b99767a9fcb7ac92de4734becb81546921b",
+    "size": 262606
   }
 ]

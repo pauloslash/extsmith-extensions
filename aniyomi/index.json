@@ -40,10 +40,10 @@
   {
     "name": "Aniyomi: Pluto TV",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.plutotv",
-    "apk": "aniyomi-ptbr.plutotv-v14.6.apk",
+    "apk": "aniyomi-ptbr.plutotv-v14.8.apk",
     "lang": "pt-BR",
-    "code": 6,
-    "version": "14.6",
+    "code": 8,
+    "version": "14.8",
     "nsfw": 0,
     "sources": [
       {
@@ -53,7 +53,7 @@
         "baseUrl": "https://pluto.tv"
       }
     ],
-    "sha256": "69e7d740f1044985f1606d97648a91f9b68536cd5e1a3e1c4fb92c26277a7483",
-    "size": 131741
+    "sha256": "1fe6e811a523af9a6cde1773a79c8cb5342910d1bf702b1727ce78390336de86",
+    "size": 135364
   }
 ]

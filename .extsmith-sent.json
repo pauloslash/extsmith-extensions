@@ -6,5 +6,13 @@
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.plutotv": {
     "file": "aniyomi-ptbr.plutotv-v14.6.apk",
     "size": 131741
+  },
+  "tadami:com.sf.tadami.extension.ptbr.meusanimesblog": {
+    "file": "tadami-ptbr.meusanimesblog-v1.5.24.apk",
+    "size": 281890
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog": {
+    "file": "aniyomi-ptbr.meusanimesblog-v14.24.apk",
+    "size": 166067
   }
 }

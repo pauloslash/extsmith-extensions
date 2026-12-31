@@ -18,6 +18,24 @@
     "size": 281890
   },
   {
+    "name": "Tadami: Overflix",
+    "pkg": "com.sf.tadami.extension.ptbr.overflix",
+    "apk": "tadami-ptbr.overflix-v1.5.12.apk",
+    "lang": "en",
+    "code": 12,
+    "version": "1.5.12",
+    "sources": [
+      {
+        "name": "Overflix",
+        "lang": "en",
+        "id": "2599678406619740338",
+        "baseUrl": "https://encontrei.me"
+      }
+    ],
+    "sha256": "d931c3d8bfe81e85afd54f7de0f18542213ddd9d30b0ac431051cfb6a23f174f",
+    "size": 266718
+  },
+  {
     "name": "Tadami: Pluto TV",
     "pkg": "com.sf.tadami.extension.ptbr.plutotv",
     "apk": "tadami-ptbr.plutotv-v1.5.6.apk",

@@ -14,5 +14,13 @@
   "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.meusanimesblog": {
     "file": "aniyomi-ptbr.meusanimesblog-v14.24.apk",
     "size": 166067
+  },
+  "tadami:com.sf.tadami.extension.ptbr.overflix": {
+    "file": "tadami-ptbr.overflix-v1.5.12.apk",
+    "size": 266718
+  },
+  "aniyomi:eu.kanade.tachiyomi.animeextension.ptbr.overflix": {
+    "file": "aniyomi-ptbr.overflix-v14.12.apk",
+    "size": 153871
   }
 }
